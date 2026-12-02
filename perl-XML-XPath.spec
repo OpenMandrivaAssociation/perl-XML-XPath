@@ -6,10 +6,10 @@
 Summary:	XML::XPath - a set of modules for parsing and evaluating XPath statements
 Name:		perl-%{modname}
 Version:	%{modver}
-Release:	6
+Release:	7
 License:	GPLv2+ or Artistic
 Group:		Development/Perl
-Url:		https://sergeant.org
+Url:		https://metacpan.org/release/XML-XPath
 Source0:	https://cpan.metacpan.org/authors/id/M/MA/MANWAR/XML-XPath-%{modver}.tar.gz
 # (oe) http://rt.cpan.org/NoAuth/Bug.html?id=6363
 Patch0:		XML-XPath-1.13-bug6363.diff
